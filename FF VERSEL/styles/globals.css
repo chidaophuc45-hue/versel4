@@ -1,0 +1,5 @@
+/* Basic reset */
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: #fff; color:#111; }
+.container { max-width: 980px; margin: 24px auto; padding: 16px; }
+.button { padding: 10px 16px; border-radius: 6px; border: none; cursor: pointer; }
+.form { display:flex; flex-direction:column; gap:8px; max-width:420px; }
